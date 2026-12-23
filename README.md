@@ -4,6 +4,8 @@
 
 [安卓 APK / Android Beta 2](https://github.com/NEU-L/EnglishOS-Community/releases/download/android-v1.0.0-beta.2/EnglishOS-Community-Android-1.0.0-beta.2.apk) · [下载 Windows 安装包 / Download for Windows x64](https://github.com/NEU-L/EnglishOS-Community/releases/download/v1.1.0/EnglishOS-Community-1.1.0-Windows-x64.zip) · [全部版本 / Releases](https://github.com/NEU-L/EnglishOS-Community/releases) · [English](#english)
 
+[题目纠错 / Corrections](https://github.com/NEU-L/EnglishOS-Community/issues/new?template=correction.yml) · [其他反馈 / Feedback](https://github.com/NEU-L/EnglishOS-Community/issues/new/choose) · [免责声明 / Disclaimer](DISCLAIMER.md) · [隐私 / Privacy](PRIVACY.md) · [授权 / Licensing](CONTENT_LICENSE.md)
+
 由 [L-NEU](https://github.com/NEU-L) 制作的非官方离线练习软件，专门面向东北大学（中国）硕士英语期末考试前三大题。可按题型练习，也可以用 45 分钟做一套 45 题的模拟卷。学习记录保存在本机，无需注册。
 
 ![EnglishOS Community 学习首页 / Dashboard](docs/home.png)
@@ -96,4 +98,12 @@ npm start
 
 在 Windows 上运行 `npm run build` 生成安装程序。 / Run `npm run build` on Windows to build the installer.
 
-本项目由个人独立开发，未经校方背书。当前版本未指定开源许可证。 / This independent project is not endorsed by the university. No open-source license has been selected for this version.
+## 授权与反馈 / Licensing and feedback
+
+[MIT](LICENSE) 适用于程序代码。作者有权许可的原创练习、翻译和解析采用 [CC BY-NC-SA 4.0](CONTENT_LICENSE.md)。品牌标识和第三方材料另行处理。转载整套应用时，请分别核对各部分的权限。
+
+[MIT](LICENSE) covers the code. Original exercises, translations and explanations that the author can license are under [CC BY-NC-SA 4.0](CONTENT_LICENSE.md). Branding and third-party materials are separate. Check each component before redistributing the complete app.
+
+[题目纠错 / Corrections](https://github.com/NEU-L/EnglishOS-Community/issues/new?template=correction.yml) · [其他反馈 / Feedback](https://github.com/NEU-L/EnglishOS-Community/issues/new/choose) · [免责声明 / Disclaimer](DISCLAIMER.md) · [隐私 / Privacy](PRIVACY.md) · [授权 / Licensing](CONTENT_LICENSE.md)
+
+[反馈指南与权利人联系渠道 / Reporting guide and rights concerns](CONTRIBUTING.md)

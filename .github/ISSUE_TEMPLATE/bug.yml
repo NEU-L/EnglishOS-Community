@@ -1,0 +1,25 @@
+name: "软件故障 / Bug"
+description: "闪退、界面或进度问题 / Crashes, display or progress issues"
+title: "[bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "公开可见。请勿上传个人信息、证明文件、教材或试卷。 / Public report. Omit personal details, evidence documents, textbooks and exams."
+  - type: textarea
+    id: field1
+    attributes:
+      label: "平台、系统和应用版本 / Platform, OS and app version"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "复现步骤 / Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: field3
+    attributes:
+      label: "实际与预期结果 / Actual and expected results"
+    validations:
+      required: true

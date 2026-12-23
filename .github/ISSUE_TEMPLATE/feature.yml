@@ -1,0 +1,19 @@
+name: "功能建议 / Feature"
+description: "描述学习场景和改进思路 / Describe a study need and improvement"
+title: "[feature] "
+body:
+  - type: markdown
+    attributes:
+      value: "公开可见。请勿上传个人信息、证明文件、教材或试卷。 / Public report. Omit personal details, evidence documents, textbooks and exams."
+  - type: textarea
+    id: field1
+    attributes:
+      label: "使用场景和困难 / Use case and problem"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "期望改进 / Proposed improvement"
+    validations:
+      required: true

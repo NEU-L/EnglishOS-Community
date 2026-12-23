@@ -1,0 +1,31 @@
+name: "题目纠错 / Correction"
+description: "答案、语法、翻译或解析 / Answer, grammar, translation or explanation"
+title: "[correction] "
+body:
+  - type: markdown
+    attributes:
+      value: "公开可见。请勿上传个人信息、证明文件、教材或试卷。 / Public report. Omit personal details, evidence documents, textbooks and exams."
+  - type: textarea
+    id: field1
+    attributes:
+      label: "平台与版本 / Platform and version"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "题型及关键词或短片段（题号会变化） / Section and keyword or short excerpt (order varies)"
+    validations:
+      required: true
+  - type: textarea
+    id: field3
+    attributes:
+      label: "当前内容与疑点 / Current content and concern"
+    validations:
+      required: true
+  - type: textarea
+    id: field4
+    attributes:
+      label: "建议改法及依据 / Suggested correction and reasoning"
+    validations:
+      required: false

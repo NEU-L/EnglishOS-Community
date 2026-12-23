@@ -1,0 +1,19 @@
+name: "权益与隐私 / Rights and privacy"
+description: "仅提交公开线索 / Public references only"
+title: "[rights] "
+body:
+  - type: markdown
+    attributes:
+      value: "公开可见。请勿上传个人信息、证明文件、教材或试卷。 / Public report. Omit personal details, evidence documents, textbooks and exams."
+  - type: textarea
+    id: field1
+    attributes:
+      label: "涉及的版本与位置或公开链接 / Version and location or public URL"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "问题概述与期望处理方式 / Concern and requested action"
+    validations:
+      required: true
