@@ -1,0 +1,46 @@
+{
+  "name": "englishos-community",
+  "productName": "EnglishOS Community",
+  "version": "1.1.0",
+  "main": "main.cjs",
+  "description": "EnglishOS Community · 英语练习工具",
+  "author": "L-NEU",
+  "build": {
+    "npmRebuild": false,
+    "appId": "community.lneu.englishos",
+    "electronVersion": "42.11.18",
+    "files": [
+      "app.js",
+      "ui.js",
+      "practice.js",
+      "translations.js",
+      "syntax.js",
+      "vocabulary.js",
+      "index.html",
+      "style.css",
+      "main.cjs",
+      "brand.png"
+    ],
+    "win": {
+      "signAndEditExecutable": false,
+      "target": "nsis",
+      "icon": "brand.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "EnglishOS-Community-Setup.exe"
+    },
+    "copyright": "Copyright © L-NEU"
+  },
+  "scripts": {
+    "test": "node verify.cjs",
+    "start": "electron .",
+    "build": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "42.11.18",
+    "electron-builder": "26.18.0"
+  },
+  "license": "UNLICENSED"
+}
