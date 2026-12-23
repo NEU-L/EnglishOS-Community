@@ -2,7 +2,7 @@
 
 **东北大学（中国）硕士英语期末考试专项练习 · Parts I–III of the Graduate English Final at Northeastern University, China**
 
-[下载 Windows 安装包 / Download for Windows x64](https://github.com/NEU-L/EnglishOS-Community/releases/download/v1.1.0/EnglishOS-Community-1.1.0-Windows-x64.zip) · [全部版本 / Releases](https://github.com/NEU-L/EnglishOS-Community/releases) · [English](#english)
+[安卓 APK / Android Beta 2](https://github.com/NEU-L/EnglishOS-Community/releases/download/android-v1.0.0-beta.2/EnglishOS-Community-Android-1.0.0-beta.2.apk) · [下载 Windows 安装包 / Download for Windows x64](https://github.com/NEU-L/EnglishOS-Community/releases/download/v1.1.0/EnglishOS-Community-1.1.0-Windows-x64.zip) · [全部版本 / Releases](https://github.com/NEU-L/EnglishOS-Community/releases) · [English](#english)
 
 由 [L-NEU](https://github.com/NEU-L) 制作的非官方离线练习软件，专门面向东北大学（中国）硕士英语期末考试前三大题。可按题型练习，也可以用 45 分钟做一套 45 题的模拟卷。学习记录保存在本机，无需注册。
 
@@ -10,7 +10,17 @@
 
 ## 下载与安装
 
-1. 点击上方下载链接，或在 Releases 的 Assets 中选择 `EnglishOS-Community-1.1.0-Windows-x64.zip`（约 106 MiB）。
+### Android · 1.0.0 Beta 2
+
+[下载 Android APK](https://github.com/NEU-L/EnglishOS-Community/releases/download/android-v1.0.0-beta.2/EnglishOS-Community-Android-1.0.0-beta.2.apk)，支持 Android 8.0 及以上，建议更新 Android System WebView。下载后直接点开 APK 安装，无需解压。若系统询问安装权限，请先核对来源，仅授权本次使用的浏览器或文件管理器，安装后可关闭该权限。已安装 Beta 1 的用户可直接覆盖安装。
+
+底部导航可切换专项，“更多”中有词汇库、错题本、学习统计、收藏和夜间模式。日常练习答对后停留原位，答错后滑到解析。模拟考试交卷后再显示答案。应用不申请联网权限，手机和电脑各自保存学习记录，不会自动同步。
+
+<img src="docs/android-home.png" alt="安卓首页 / Android home screen" width="300">
+
+### Windows x64 · 1.1.0
+
+1. 点击顶部的 Windows 下载链接，或在 Releases 的 Assets 中选择 `EnglishOS-Community-1.1.0-Windows-x64.zip`（约 106 MiB）。
 2. 右键选择“全部解压缩”，双击 `EnglishOS-Community-Setup.exe`，按向导安装。
 3. 从开始菜单打开 EnglishOS Community。安装包已包含运行环境和题库，支持离线使用。
 
@@ -45,6 +55,12 @@
 ## English
 
 EnglishOS Community is an unofficial offline practice app by [L-NEU](https://github.com/NEU-L). It focuses exclusively on the first three sections of the graduate English final exam for master’s students at **Northeastern University in China**. The interface and explanations are in Chinese. English exercises include Chinese translations. Progress stays on your device, with no account required.
+
+### Install on Android · 1.0.0 Beta 2
+
+[Download the Android APK](https://github.com/NEU-L/EnglishOS-Community/releases/download/android-v1.0.0-beta.2/EnglishOS-Community-Android-1.0.0-beta.2.apk) for Android 8.0 or later. Keep Android System WebView up to date. Open the APK directly, without extracting it. If prompted, verify the source and allow installation only for the browser or file manager you used. You can revoke that permission afterwards. Install over Beta 1 to keep your local progress.
+
+Use the bottom tabs for practice and More for vocabulary, mistakes, statistics, bookmarks and dark mode. During practice, correct answers keep your reading position and incorrect answers scroll to the explanation. Mock exams reveal answers after submission. The app requests no internet permission. Desktop and phone progress are stored separately.
 
 ### Install on Windows x64
 
